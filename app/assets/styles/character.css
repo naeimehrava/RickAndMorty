@@ -1,0 +1,79 @@
+@layer components {
+  .character-screen {
+    @apply min-h-screen bg-surface font-rubik text-text-primary;
+  }
+
+  .character-list-title {
+    @apply sr-only;
+  }
+
+  .character-content {
+    @apply px-content-gutter-mobile;
+  }
+
+  .character-results,
+  .character-detail-content {
+    @apply mx-auto grid max-w-content py-section-mobile md:py-section-desktop;
+  }
+
+  .character-results {
+    @apply gap-entry-gap;
+  }
+
+  .character-results-pagination {
+    @apply md:pt-card;
+  }
+
+  .character-detail-content {
+    @apply gap-section-mobile md:gap-section-desktop;
+  }
+
+  .character-detail-section {
+    @apply grid gap-5 md:gap-entry-gap;
+  }
+
+  .character-search {
+    @apply flex items-center gap-card rounded-search bg-surface p-card;
+  }
+
+  .character-row {
+    @apply flex h-full flex-col gap-card rounded-entry p-card font-rubik text-text-primary;
+    @apply hover:inset-ring hover:inset-ring-outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-action;
+  }
+
+  .character-row-title {
+    @apply text-entry-title font-bold;
+  }
+
+  .character-portrait {
+    @apply block aspect-square w-full overflow-hidden rounded-search;
+  }
+
+  .character-portrait img {
+    @apply size-full object-cover;
+  }
+
+  .character-status {
+    @apply flex items-center gap-inline-gap font-rubik text-body text-text-primary;
+  }
+
+  .character-status-dot {
+    @apply size-3 shrink-0 rounded-full bg-text-metadata;
+  }
+
+  .character-summary {
+    @apply flex flex-col gap-card font-rubik text-text-primary md:flex-row md:items-center md:gap-12;
+  }
+
+  .character-summary-portrait {
+    @apply w-45 shrink-0 md:w-60;
+  }
+
+  .character-summary-content {
+    @apply grid min-w-0 gap-card;
+  }
+
+  .character-summary-title {
+    @apply text-detail-title-mobile font-medium wrap-break-word md:text-detail-title-desktop;
+  }
+}

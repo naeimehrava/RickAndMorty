@@ -1,0 +1,44 @@
+@theme {
+  --color-surface: #2c2e30;
+  --color-hero-end: #0e0e0e;
+  --color-field: #3b3d3f;
+  --color-outline: #404244;
+  --color-text-primary: #ffffff;
+  --color-text-pagination: #989a9c;
+  --color-text-metadata: #989898;
+  --color-action: #b2df28;
+  --color-on-action: #00333d;
+  --color-detail-accent: #0ad7f1;
+  --color-detail-surface: #2a3538;
+
+  --font-rubik: "Rubik", sans-serif;
+
+  --text-control: 14px;
+  --text-control--line-height: 21px;
+  --text-body: 16px;
+  --text-body--line-height: normal;
+  --text-entry-title: 20px;
+  --text-entry-title--line-height: normal;
+  --text-section-title: 24px;
+  --text-section-title--line-height: normal;
+  --text-detail-title-mobile: 24px;
+  --text-detail-title-mobile--line-height: normal;
+  --text-detail-title-desktop: 32px;
+  --text-detail-title-desktop--line-height: normal;
+
+  --spacing-inline-gap: 8px;
+  --spacing-control-block: 12px;
+  --spacing-card: 16px;
+  --spacing-entry-gap: 24px;
+  --spacing-section-mobile: 32px;
+  --spacing-section-desktop: 64px;
+  --spacing-control-height: 48px;
+  --spacing-content-gutter-mobile: 16px;
+  --spacing-content-gutter-desktop: 156px;
+  --container-content: 1608px;
+
+  --radius-control: 4px;
+  --radius-search: 8px;
+  --radius-entry: 16px;
+  --radius-pagination: 64px;
+}
