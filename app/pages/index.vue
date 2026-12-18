@@ -35,9 +35,8 @@ function listUrl(name: string, page: number) {
 
 function search(value: string) {
   const name = value.trim()
-  if (name === submittedName.value && status.value === 'error') return refresh()
-  const currentPage = status.value === 'success' && results.value ? results.value.page : requestedPage.value
-  return navigateTo(listUrl(name, name === submittedName.value ? currentPage : 1))
+  if (name === submittedName.value) return refresh()
+  return navigateTo(listUrl(name, 1))
 }
 
 const title = computed(() => submittedName.value
